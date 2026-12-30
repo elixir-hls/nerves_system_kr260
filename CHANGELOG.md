@@ -12,7 +12,10 @@ follows:
    releases, and Linux kernel updates. They're also made to fix bugs and add
    features to the build infrastructure.
 
-## Unreleased
+## v0.3.0-usb.1
+
+A pre-release of the branch `usb-sideband`, for applications that need `/dev/ehls_usb`
+(elixir-hls-fm-radio on the KR260). It is v0.2.0 with the changes below, and is not on Hex.
 
 * Changes
   * Linux: `/dev/ehls_usb` gives a USB device's bulk endpoint to a circuit in
